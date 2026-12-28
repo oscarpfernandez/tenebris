@@ -1,0 +1,8 @@
+// Animated flats and wall textures: <flat|texture> <first> <last> <tics per frame>
+// Ranges follow WAD order (F_START..F_END for flats, TEXTURE1 order for textures).
+flat SLIME1 SLIME4 8
+flat LAVA1 LAVA4 8
+flat WATER1 WATER4 8
+texture SCREEN1 SCREEN3 12
+texture FLESH1 FLESH3 10
+flat BLOOD1 BLOOD4 8

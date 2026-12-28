@@ -1,0 +1,122 @@
+// Tenebris roster for classic WAD levels.
+//
+// Classic map lumps only record *where* things are placed (by type number);
+// what each number means is up to the engine's actor definitions. This file is
+// loaded after Tenebris's own THINGDEF (assets/thingdef.txt) in the
+// tenebris-roster.wad add-on and assigns the type numbers used by existing
+// levels to Tenebris's original actors, grouped by gameplay role.
+// Later statements win; "none" removes a mapping.
+
+// Light hitscan soldiers -> Trooper
+doomednum 3004 Trooper
+doomednum 84   Leaper
+
+// Heavier hitscan soldiers -> Gunner (burst fire)
+doomednum 9    Gunner
+doomednum 65   Gunner
+
+// Common projectile throwers -> Spitter (acid spread)
+doomednum 3001 Spitter
+
+// Floating projectile casters -> Drone
+doomednum 3005 Drone
+
+// Small fast flyers -> Swarmer
+doomednum 3006 Swarmer
+
+// Spawners -> Broodmother (births Brood spiderlings)
+doomednum 71   Broodmother
+
+// Melee rushers -> Charger
+doomednum 3002 Charger
+
+// Fast stealthy melee -> Wretch
+doomednum 58   Wretch
+
+// Homing-missile casters -> Shroud
+doomednum 66   Shroud
+
+// Teleporting nightmare casters -> Hollowman
+doomednum 64   Hollowman
+
+// Rapid-fire heavies -> Marionette (needle volleys)
+doomednum 68   Marionette
+
+// Mid-sized heavies -> Husk
+doomednum 69   Husk
+
+// Artillery -> Mortar
+doomednum 67   Mortar
+
+// Bosses -> Warden / Abomination
+doomednum 3003 Warden
+doomednum 16   Abomination
+doomednum 7    Abomination
+
+// Weapons
+doomednum 2001 ScattergunPickup
+doomednum 82   ScattergunPickup
+doomednum 2002 PulseRiflePickup
+doomednum 2003 PulseRiflePickup
+doomednum 2004 PulseRiflePickup
+doomednum 2006 PulseRiflePickup
+doomednum 2005 BulletBox
+
+// Ammunition
+doomednum 2007 BulletClip
+doomednum 2048 BulletBox
+doomednum 2008 Shells
+doomednum 2049 ShellBox
+doomednum 2047 CellPack
+doomednum 17   LargeCellPack
+doomednum 2010 CellPack
+doomednum 2046 LargeCellPack
+doomednum 8    Backpack
+
+// Health, armour and power-up slots
+doomednum 2014 HealthVial
+doomednum 2011 SmallMedkit
+doomednum 2012 Medkit
+doomednum 2023 Medkit
+doomednum 2013 Overcharge
+doomednum 83   Overcharge
+doomednum 2022 Overcharge
+doomednum 2015 ArmorShard
+doomednum 2018 LightArmor
+doomednum 2025 LightArmor
+doomednum 2019 HeavyArmor
+
+// Keys (card and skull variants share a colour)
+doomednum 5    BlueCard
+doomednum 40   BlueCard
+doomednum 6    YellowCard
+doomednum 39   YellowCard
+doomednum 13   RedCard
+doomednum 38   RedCard
+
+// Solid decorations
+doomednum 2035 ExplosiveCanister
+doomednum 2028 FloorLamp
+doomednum 85   FloorLamp
+doomednum 86   FloorLamp
+doomednum 35   FloorLamp
+doomednum 44   FloorLamp
+doomednum 45   FloorLamp
+doomednum 46   FloorLamp
+doomednum 55   FloorLamp
+doomednum 56   FloorLamp
+doomednum 57   FloorLamp
+doomednum 70   FloorLamp
+doomednum 48   TechColumn
+doomednum 30   ShortPillar
+doomednum 31   ShortPillar
+doomednum 32   ShortPillar
+doomednum 33   ShortPillar
+doomednum 36   ShortPillar
+doomednum 37   ShortPillar
+doomednum 34   none
+
+// Remaining power-up slots become small armour bonuses
+doomednum 2024 ArmorShard
+doomednum 2026 ArmorShard
+doomednum 2045 ArmorShard
